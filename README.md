@@ -1,7 +1,7 @@
 # SnapAR Studio • Web Lens Tester & Inspector
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template/new)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-00e676?style=flat&logo=snapchat)](https://snap-lens-studio-production.up.railway.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-00e676?style=flat&logo=snapchat)](https://github.com/nyxxxtech-ai/snap-lens-studio)
 [![Camera Kit](https://img.shields.io/badge/Camera%20Kit-v1.22.0%20WebGL2-fffc00?style=flat)](https://camera-kit.snap.com/)
 
 A standalone, production-grade Snapchat Web AR Lens Testing Suite built with **Snapchat Camera Kit WebGL2 (`@snap/camera-kit@1.22.0`)**.
@@ -13,9 +13,9 @@ Upload any Snapchat `.lns` (or `.zip`) lens bundle, inspect its 3D assets, textu
 ## 🌐 Instant Cloud Access (Zero Install)
 
 - **Production Web App (Permanent 24/7)**:
-  👉 [https://snap-lens-studio-production.up.railway.app](https://snap-lens-studio-production.up.railway.app)
+  👉 [https://github.com/nyxxxtech-ai/snap-lens-studio](https://github.com/nyxxxtech-ai/snap-lens-studio)
 - **Direct Package Download (1-Click Run)**:
-  👉 [Download `snap-lens-studio-standalone.zip`](https://snap-lens-studio-production.up.railway.app/api/download_package)
+  👉 [Download `snap-lens-studio-standalone.zip`](https://github.com/nyxxxtech-ai/snap-lens-studio/api/download_package)
 
 *(HTTPS required by mobile Safari & Chrome for camera / microphone permissions).*
 
